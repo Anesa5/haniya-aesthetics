@@ -213,3 +213,32 @@
         gap: 30px;
     }
 }
+
+
+/* Footer Google Maps Location */
+
+.footer-location-link {
+    color: #fdfdfd;
+    text-decoration: none;
+    display: inline-block;
+    line-height: 1.8;
+    transition: color 0.3s ease;
+    cursor: pointer;
+}
+
+.footer-location-link:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+.footer-location-link span {
+    display: block;
+    color: #fdfdfd;
+    font-weight: 600;
+    margin-top: 5px;
+    font-size: 14px;
+}
+
+.footer-location-link:hover span {
+    color: #ffffff;
+}
