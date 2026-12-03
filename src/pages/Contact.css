@@ -658,3 +658,271 @@
         font-size: 1.5rem;
     }
 }
+
+
+/* =================================
+   GOOGLE MAPS SECTION
+================================= */
+
+.contact-map-section {
+    width: 100%;
+    margin-top: 80px;
+    padding-bottom: 60px;
+}
+
+.map-header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.map-header h2 {
+    font-size: 38px;
+    font-weight: 700;
+    margin: 15px 0;
+    color: #fff;
+}
+
+.map-header p {
+    color: #aaa;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+.map-container {
+    width: 100%;
+    height: 450px;
+    overflow: hidden;
+    border-radius: 18px;
+    border: 1px solid rgba(255, 107, 138, 0.35);
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.25);
+}
+
+.map-container iframe {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+.map-directions {
+    text-align: center;
+    margin-top: 22px;
+}
+
+.map-directions a {
+    display: inline-block;
+    padding: 13px 28px;
+    background: #FF6B8A;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.map-directions a:hover {
+    background: #e94f75;
+    transform: translateY(-3px);
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 768px) {
+
+    .contact-map-section {
+        margin-top: 50px;
+        padding-bottom: 40px;
+    }
+
+    .map-header h2 {
+        font-size: 28px;
+    }
+
+    .map-header p {
+        font-size: 14px;
+    }
+
+    .map-container {
+        height: 320px;
+        border-radius: 12px;
+    }
+
+}
+
+
+
+
+/* FLOATING MAP SECTION */
+
+.contact-map-section {
+    width: 100%;
+    margin-top: 80px;
+    padding-bottom: 70px;
+}
+
+.map-header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.map-header h2 {
+    font-size: 38px;
+    color: #fff;
+    margin: 15px 0;
+}
+
+.map-header p {
+    color: #aaa;
+}
+
+/* MAP BACKGROUND */
+
+.floating-map-wrapper {
+    position: relative;
+    width: 100%;
+    height: 520px;
+    display: flex;
+    align-items: center;
+}
+
+.background-map {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    border-radius: 18px;
+}
+
+.background-map iframe {
+    width: 100%;
+    height: 100%;
+    display: block;
+    border: 0;
+}
+
+/* FLOATING WHITE CARD */
+
+.floating-clinic-card {
+    position: relative;
+    z-index: 2;
+    width: 390px;
+    margin-left: 7%;
+    padding: 30px;
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.20);
+    color: #222;
+}
+
+.floating-card-heading {
+    margin-bottom: 25px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #eee;
+}
+
+.floating-card-heading span {
+    color: #FF6B8A;
+    font-size: 22px;
+}
+
+.floating-card-heading h3 {
+    font-size: 24px;
+    color: #222;
+    margin: 8px 0;
+}
+
+.floating-card-heading p {
+    color: #888;
+    font-size: 13px;
+    margin: 0;
+}
+
+/* CARD INFORMATION */
+
+.floating-info-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    margin-bottom: 23px;
+}
+
+.floating-icon {
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #fff0f4;
+    border-radius: 10px;
+    font-size: 19px;
+}
+
+.floating-info-item h4 {
+    font-size: 15px;
+    color: #222;
+    margin: 0 0 6px;
+}
+
+.floating-info-item p,
+.floating-info-item a {
+    color: #777;
+    font-size: 13px;
+    line-height: 1.7;
+    margin: 0;
+    text-decoration: none;
+}
+
+.floating-info-item strong {
+    display: block;
+    color: #FF6B8A;
+    font-size: 14px;
+    margin-top: 4px;
+}
+
+/* DIRECTIONS BUTTON */
+
+.floating-directions-btn {
+    display: block;
+    text-align: center;
+    padding: 14px;
+    background: #FF6B8A;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.floating-directions-btn:hover {
+    background: #e94f75;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .floating-map-wrapper {
+        height: auto;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .background-map {
+        position: relative;
+        height: 350px;
+        width: 100%;
+    }
+
+    .floating-clinic-card {
+        width: calc(100% - 30px);
+        max-width: 390px;
+        margin: -55px auto 0;
+        padding: 23px;
+    }
+
+    .map-header h2 {
+        font-size: 28px;
+    }
+
+}

@@ -14,14 +14,14 @@ function Contact() {
     const [focusedField, setFocusedField] = useState(null);
     const [isSubmitting, setIsSubmitting] = useState(false);
 
-    // Exact Google Maps location
+    // Google Maps Location
     const mapUrl = "https://www.google.com/maps?q=31.439148,74.283607";
 
     useEffect(() => {
         const handleScroll = () => {
             const elements = document.querySelectorAll('.animate-on-scroll');
 
-            elements.forEach(element => {
+            elements.forEach((element) => {
                 const position = element.getBoundingClientRect().top;
                 const screenPosition = window.innerHeight / 1.2;
 
@@ -34,7 +34,9 @@ function Contact() {
         window.addEventListener('scroll', handleScroll);
         handleScroll();
 
-        return () => window.removeEventListener('scroll', handleScroll);
+        return () => {
+            window.removeEventListener('scroll', handleScroll);
+        };
     }, []);
 
     const handleChange = (e) => {
@@ -50,13 +52,11 @@ function Contact() {
 
         const message = `✨ NEW BEAUTY INQUIRY ✨
 
-┌─────────────────────────────┐
-│ Name: ${formData.name}
-│ Email: ${formData.email}
-│ Phone: ${formData.phone}
-│ Service: ${formData.service || 'Not specified'}
-│ Message: ${formData.message}
-└─────────────────────────────┘
+Name: ${formData.name}
+Email: ${formData.email}
+Phone: ${formData.phone}
+Service: ${formData.service || 'Not specified'}
+Message: ${formData.message}
 
 Please respond to this inquiry.`;
 
@@ -67,6 +67,7 @@ Please respond to this inquiry.`;
 
         setTimeout(() => {
             setIsSubmitting(false);
+
             setFormData({
                 name: '',
                 email: '',
@@ -124,9 +125,11 @@ Please respond to this inquiry.`;
 
             {/* Hero Section */}
             <div className="contact-hero-premium">
+
                 <div className="hero-backdrop"></div>
 
                 <div className="hero-content">
+
                     <div className="hero-badge">
                         ✦ LET'S CONNECT ✦
                     </div>
@@ -141,6 +144,7 @@ Please respond to this inquiry.`;
                     <p>
                         Your beauty journey begins with a conversation
                     </p>
+
                 </div>
 
                 <div className="hero-wave">
@@ -155,10 +159,12 @@ Please respond to this inquiry.`;
                         />
                     </svg>
                 </div>
+
             </div>
 
             {/* Main Content */}
             <div className="contact-main">
+
                 <div className="container">
 
                     <div className="contact-grid">
@@ -167,6 +173,7 @@ Please respond to this inquiry.`;
                         <div className="contact-info-section animate-on-scroll">
 
                             <div className="info-header">
+
                                 <span className="info-badge">
                                     ✦ CONNECT WITH US ✦
                                 </span>
@@ -181,11 +188,13 @@ Please respond to this inquiry.`;
                                 <p>
                                     Reach out to us through any of these channels
                                 </p>
+
                             </div>
 
                             <div className="info-cards">
 
                                 {contactInfo.map((info, index) => (
+
                                     <div
                                         key={index}
                                         className="info-card"
@@ -218,10 +227,13 @@ Please respond to this inquiry.`;
                                                     aria-label="Open Haniya Aesthetics location on Google Maps"
                                                 >
                                                     {info.details[0]}
-                                                    <br></br>
+
+                                                    <br />
+
                                                     <span className="map-link-text">
                                                         📍 View on Google Maps ↗
                                                     </span>
+
                                                 </a>
 
                                             ) : (
@@ -235,7 +247,9 @@ Please respond to this inquiry.`;
                                             )}
 
                                         </div>
+
                                     </div>
+
                                 ))}
 
                             </div>
@@ -246,6 +260,7 @@ Please respond to this inquiry.`;
                         <div className="contact-form-section animate-on-scroll">
 
                             <div className="form-header">
+
                                 <h2>
                                     Send us a{' '}
                                     <span className="gradient-text">
@@ -256,6 +271,7 @@ Please respond to this inquiry.`;
                                 <p>
                                     We'll get back to you within 24 hours
                                 </p>
+
                             </div>
 
                             <form
@@ -265,6 +281,7 @@ Please respond to this inquiry.`;
 
                                 {/* Name */}
                                 <div className="form-group">
+
                                     <input
                                         type="text"
                                         name="name"
@@ -285,12 +302,14 @@ Please respond to this inquiry.`;
                                     </label>
 
                                     <div className="input-border"></div>
+
                                 </div>
 
                                 {/* Email and Phone */}
                                 <div className="form-row">
 
                                     <div className="form-group">
+
                                         <input
                                             type="email"
                                             name="email"
@@ -311,9 +330,11 @@ Please respond to this inquiry.`;
                                         </label>
 
                                         <div className="input-border"></div>
+
                                     </div>
 
                                     <div className="form-group">
+
                                         <input
                                             type="tel"
                                             name="phone"
@@ -334,6 +355,7 @@ Please respond to this inquiry.`;
                                         </label>
 
                                         <div className="input-border"></div>
+
                                     </div>
 
                                 </div>
@@ -347,7 +369,9 @@ Please respond to this inquiry.`;
                                         onChange={handleChange}
                                         className="service-select"
                                     >
+
                                         {services.map((service, index) => (
+
                                             <option
                                                 key={index}
                                                 value={
@@ -358,7 +382,9 @@ Please respond to this inquiry.`;
                                             >
                                                 {service}
                                             </option>
+
                                         ))}
+
                                     </select>
 
                                     <div className="select-arrow">
@@ -399,6 +425,7 @@ Please respond to this inquiry.`;
                                     className="submit-btn"
                                     disabled={isSubmitting}
                                 >
+
                                     {isSubmitting ? (
 
                                         <span className="spinner">
@@ -426,6 +453,7 @@ Please respond to this inquiry.`;
                                         </>
 
                                     )}
+
                                 </button>
 
                             </form>
@@ -433,7 +461,91 @@ Please respond to this inquiry.`;
                         </div>
 
                     </div>
+
+                    {/* Google Maps Section */}
+
+                    {/* Floating Clinic Info Card Over Map */}
+                    <div className="contact-map-section animate-on-scroll">
+
+                        <div className="map-header">
+                            <span className="info-badge">✦ FIND US ✦</span>
+                            <h2>
+                                Visit Our <span className="gradient-text">Clinic</span>
+                            </h2>
+                            <p>We look forward to welcoming you.</p>
+                        </div>
+
+                        <div className="floating-map-wrapper">
+
+                            {/* Google Map Background */}
+                            <div className="background-map">
+                                <iframe
+                                    src="https://www.google.com/maps?q=31.439148,74.283607&output=embed"
+                                    title="Haniya Aesthetics Location"
+                                    width="100%"
+                                    height="100%"
+                                    style={{ border: 0 }}
+                                    loading="lazy"
+                                    allowFullScreen
+                                    referrerPolicy="no-referrer-when-downgrade"
+                                ></iframe>
+                            </div>
+
+                            {/* Floating White Card */}
+                            <div className="floating-clinic-card">
+
+                                <div className="floating-card-heading">
+                                    <span>✦</span>
+                                    <h3>Haniya Aesthetics</h3>
+                                    <p>Your Beauty, Our Passion</p>
+                                </div>
+
+                                <div className="floating-info-item">
+                                    <div className="floating-icon">📍</div>
+                                    <div>
+                                        <h4>Our Location</h4>
+                                        <p>
+                                            89C Main Rd, near Wapda Town,
+                                            Block C2, Lahore, 54000
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <div className="floating-info-item">
+                                    <div className="floating-icon">📞</div>
+                                    <div>
+                                        <h4>Phone Number</h4>
+                                        <a href="tel:+923104604041">
+                                            +92 3104604041
+                                        </a>
+                                    </div>
+                                </div>
+
+                                <div className="floating-info-item">
+                                    <div className="floating-icon">⏰</div>
+                                    <div>
+                                        <h4>Opening Hours</h4>
+                                        <p>Monday - Sunday</p>
+                                        <strong>10:00 AM - 8:00 PM</strong>
+                                    </div>
+                                </div>
+
+                                <a
+                                    href="https://www.google.com/maps/dir/?api=1&destination=31.439148,74.283607"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="floating-directions-btn"
+                                >
+                                    Get Directions →
+                                </a>
+
+                            </div>
+                        </div>
+                    </div>
+
+
                 </div>
+
             </div>
 
             {/* CTA Section */}
@@ -462,6 +574,7 @@ Please respond to this inquiry.`;
                     </button>
 
                 </div>
+
             </div>
 
         </div>
