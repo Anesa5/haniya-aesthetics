@@ -1,5 +1,4 @@
 import { useState } from 'react';
-import { useNavigate } from 'react-router-dom';
 import './Services.css';
 
 // ===== IMPORT ALL IMAGES FROM src/assets/ =====
@@ -22,7 +21,6 @@ import bikini from "../assets/Bikiniarealaser.jpg";
 import facechinlaser from "../assets/facechinlaser.jpg";
 
 function Services() {
-    const navigate = useNavigate();
     const [step, setStep] = useState(1);
     const [selectedService, setSelectedService] = useState(null);
     const [selectedDate, setSelectedDate] = useState(null);
@@ -37,7 +35,7 @@ function Services() {
             name: "Basic Hydra Facial",
             price: 6700,
             discountedPrice: 4000,
-            description: "Deep cleansing and hydration treatment for radiant, glowing skin",
+            description: "Enjoy a refreshing HydraFacial in Lahore for deep cleansing, gentle exfoliation, and skin hydration.",
             category: "Facial",
             popular: true,
             image: hydra
@@ -47,7 +45,7 @@ function Services() {
             name: "8 Step Hydra Facial",
             price: 11700,
             discountedPrice: 7000,
-            description: "Advanced multi-step facial with intense hydration and rejuvenation",
+            description: "Experience an advanced 8-step HydraFacial in Lahore for cleansing, exfoliation, and hydration.",
             category: "Facial",
             popular: true,
             image: steps8
@@ -57,7 +55,7 @@ function Services() {
             name: "14 Steps Hydra Facial",
             price: 16700,
             discountedPrice: 10000,
-            description: "Complete luxury facial experience with 14 specialized steps for perfect skin",
+            description: "Discover a 14-step HydraFacial treatment in Lahore for a complete skincare experience.",
             category: "Facial",
             popular: true,
             image: steps14
@@ -67,7 +65,7 @@ function Services() {
             name: "Carbon Facial",
             price: 15000,
             discountedPrice: 9000,
-            description: "Innovative carbon-based treatment for deep pore cleansing and skin renewal",
+            description: "Get a carbon facial in Lahore to help cleanse pores and improve your skin's appearance.",
             category: "Facial",
             image: carbon
         },
@@ -77,7 +75,7 @@ function Services() {
             name: "PRP + Microneedling",
             price: 7000,
             discountedPrice: 4200,
-            description: "Platelet-rich plasma therapy combined with microneedling for skin regeneration",
+            description: "Explore PRP microneedling in Lahore for personalized skin rejuvenation treatment.",
             category: "Aesthetic",
             popular: true,
             image: prp
@@ -87,7 +85,7 @@ function Services() {
             name: "Anti-aging treatment",
             price: 20000,
             discountedPrice: 12000,
-            description: "Professional anti-aging treatment for smooth, youthful-looking skin",
+            description: "Discover anti-aging treatments in Lahore to address fine lines, wrinkles, and visible signs of aging.",
             category: "Aesthetic",
             popular: true,
             image: botox
@@ -97,7 +95,7 @@ function Services() {
             name: "Lip Fillers",
             price: 14999,
             discountedPrice: 8999,
-            description: "Natural-looking lip enhancement for fuller, more defined lips",
+            description: "Explore lip fillers in Lahore for enhanced lip volume and natural-looking definition.",
             category: "Aesthetic",
             image: lipfillers
         },
@@ -106,7 +104,7 @@ function Services() {
             name: "Mole Removal Treatment",
             price: 8000,
             discountedPrice: 4800,
-            description: "Safe and professional mole removal for clear, flawless skin",
+            description: "Learn about professional mole removal treatment in Lahore following skin assessment.",
             category: "Aesthetic",
             image: mole
         },
@@ -116,7 +114,7 @@ function Services() {
             name: "Whitening Drips (1st Session)",
             price: 8000,
             discountedPrice: 4800,
-            description: "First session of our signature whitening IV therapy for glowing complexion",
+            description: "Explore IV drip therapy in Lahore with professional assessment and personalized care.",
             category: "Drips",
             popular: true,
             image: whitening
@@ -126,7 +124,7 @@ function Services() {
             name: "Whitening Drips (2nd Session)",
             price: 15000,
             discountedPrice: 9000,
-            description: "Advanced whitening infusion for enhanced skin brightness and clarity",
+            description: "Continue your IV therapy treatment plan with professional guidance in Lahore.",
             category: "Drips",
             image: whiteningInj
         },
@@ -135,7 +133,7 @@ function Services() {
             name: "Whitening Drips (3rd Session)",
             price: 22000,
             discountedPrice: 13000,
-            description: "Complete whitening package for long-lasting, radiant results",
+            description: "Explore your third IV therapy session in Lahore with appropriate medical supervision.",
             category: "Drips",
             image: whitening
         },
@@ -145,7 +143,7 @@ function Services() {
             name: "Pico Laser Treatment",
             price: 8000,
             discountedPrice: 4800,
-            description: "Advanced laser technology for skin rejuvenation and pigmentation removal",
+            description: "Discover Pico laser treatment in Lahore for selected pigmentation and skin concerns.",
             category: "PicoLaser",
             popular: true,
             image: picoTreatment
@@ -155,7 +153,7 @@ function Services() {
             name: "Pico Laser (Tattoo Removal)",
             price: 8000,
             discountedPrice: 4800,
-            description: "Safe and effective tattoo removal using advanced pico laser technology",
+            description: "Explore Pico laser tattoo removal in Lahore for targeted tattoo pigment reduction.",
             category: "PicoLaser",
             image: picoLaser
         },
@@ -165,7 +163,7 @@ function Services() {
             name: "Full Body Laser",
             price: 20000,
             discountedPrice: 12000,
-            description: "Complete full-body laser hair removal for smooth, hair-free skin",
+            description: "Get full body laser hair removal in Lahore for long-term hair reduction.",
             category: "LaserHairRemoval",
             popular: true,
             image: fullLegs
@@ -175,7 +173,7 @@ function Services() {
             name: "Full Arms Laser",
             price: 8000,
             discountedPrice: 4800,
-            description: "Professional laser hair removal for smooth, hair-free arms",
+            description: "Experience full arms laser hair removal in Lahore for unwanted hair reduction.",
             category: "LaserHairRemoval",
             image: fullArms
         },
@@ -184,7 +182,7 @@ function Services() {
             name: "Full Legs Laser",
             price: 10000,
             discountedPrice: 6000,
-            description: "Complete laser hair removal for beautifully smooth, silky legs",
+            description: "Discover full legs laser hair removal in Lahore for smoother-looking skin.",
             category: "LaserHairRemoval",
             image: fullLegs
         },
@@ -193,7 +191,7 @@ function Services() {
             name: "Face & Chin Laser",
             price: 6000,
             discountedPrice: 3600,
-            description: "Precise laser hair removal for face and chin area with gentle care",
+            description: "Get face and chin laser hair removal in Lahore with personalized treatment settings.",
             category: "LaserHairRemoval",
             image: facechinlaser
         },
@@ -202,7 +200,7 @@ function Services() {
             name: "Underarms Laser",
             price: 6000,
             discountedPrice: 3600,
-            description: "Quick and effective laser hair removal for clean, smooth underarms",
+            description: "Explore underarm laser hair removal in Lahore for unwanted hair reduction.",
             category: "LaserHairRemoval",
             image: underarms
         },
@@ -211,7 +209,7 @@ function Services() {
             name: "Bikini Area Laser",
             price: 8000,
             discountedPrice: 4800,
-            description: "Gentle laser hair removal for bikini area with comfortable experience",
+            description: "Discover bikini area laser hair removal in Lahore with personalized care.",
             category: "LaserHairRemoval",
             image: bikini
         },
@@ -266,9 +264,9 @@ function Services() {
         Description: ${selectedService.description}
         Date: ${formatDate(selectedDate)}
         Time: ${selectedTime}
-        
+
         Total Charges: PKR ${selectedService.discountedPrice.toLocaleString()}
-        
+
         Please confirm my booking.`;
 
         window.open(`https://wa.me/923104604041?text=${encodeURIComponent(message)}`, '_blank');
@@ -372,8 +370,8 @@ function Services() {
                                     <button
                                         className="card-more-btn"
                                         onClick={(e) => {
-                                            e.stopPropagation(); // Card ke click ko rokta hai
-                                            handleServiceSelect(service); // ← YAHAN CHANGE KIYA
+                                            e.stopPropagation();
+                                            handleServiceSelect(service);
                                         }}
                                     >
                                         Book Now →

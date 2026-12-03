@@ -230,9 +230,6 @@ Please respond to this inquiry.`;
 
                                                     <br />
 
-                                                    <span className="map-link-text">
-                                                        📍 View on Google Maps ↗
-                                                    </span>
 
                                                 </a>
 
@@ -462,9 +459,8 @@ Please respond to this inquiry.`;
 
                     </div>
 
-                    {/* Google Maps Section */}
+                    {/* Clinic Information Section */}
 
-                    {/* Floating Clinic Info Card Over Map */}
                     <div className="contact-map-section animate-on-scroll">
 
                         <div className="map-header">
@@ -477,21 +473,7 @@ Please respond to this inquiry.`;
 
                         <div className="floating-map-wrapper">
 
-                            {/* Google Map Background */}
-                            <div className="background-map">
-                                <iframe
-                                    src="https://www.google.com/maps?q=31.439148,74.283607&output=embed"
-                                    title="Haniya Aesthetics Location"
-                                    width="100%"
-                                    height="100%"
-                                    style={{ border: 0 }}
-                                    loading="lazy"
-                                    allowFullScreen
-                                    referrerPolicy="no-referrer-when-downgrade"
-                                ></iframe>
-                            </div>
-
-                            {/* Floating White Card */}
+                            {/* Clinic Information Card */}
                             <div className="floating-clinic-card">
 
                                 <div className="floating-card-heading">
@@ -505,8 +487,7 @@ Please respond to this inquiry.`;
                                     <div>
                                         <h4>Our Location</h4>
                                         <p>
-                                            89C Main Rd, near Wapda Town,
-                                            Block C2, Lahore, 54000
+                                            89C Main Rd, near Wapda Town, Block C2 Block C 2 Punjab Govt Housing Society, Lahore, 54000
                                         </p>
                                     </div>
                                 </div>
@@ -529,15 +510,6 @@ Please respond to this inquiry.`;
                                         <strong>10:00 AM - 8:00 PM</strong>
                                     </div>
                                 </div>
-
-                                <a
-                                    href="https://www.google.com/maps/dir/?api=1&destination=31.439148,74.283607"
-                                    target="_blank"
-                                    rel="noopener noreferrer"
-                                    className="floating-directions-btn"
-                                >
-                                    Get Directions →
-                                </a>
 
                             </div>
                         </div>

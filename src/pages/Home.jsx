@@ -118,7 +118,7 @@ function Home() {
                 <div className="hero-bg"></div>
                 <div className="hero-container">
                     <div className="hero-content">
-                        <h1>Elevating Confidence Through Expert Aesthetics</h1>
+                        <h1>Professional Aesthetic Clinic in Lahore for Healthy, Radiant Skin</h1>
                         <button className="book-btn hero-btn" onClick={bookAppointment}>
                             Book Now
                         </button>
@@ -131,16 +131,16 @@ function Home() {
                 <div className="container">
                     <div className="about-home-grid">
                         <div className="about-home-content animate-on-scroll">
-                            <span className="section-tag">ABOUT US</span>
+                            <span className="section-tag">About Us</span>
                             <h2>
-                                Your Trusted Partner in <span>Aesthetic Excellence</span>
+                                About Haniya Aesthetics <span>Your Aesthetic Clinic in Lahore</span>
                             </h2>
-                            <p>
-                                Haniya Aesthetics is a leading aesthetic clinic in Lahore committed to enhancing natural beauty through expert care and advanced skin treatments. Our mission is to help every client achieve healthy, radiant skin with safe, effective, and customized aesthetic solutions.
-                            </p>
-                            <p>
-                                Our team of experienced dermatologists and skincare professionals uses the latest technologies to deliver personalized treatments designed around your unique needs. At Haniya Aesthetics, we believe that confidence starts with healthy skin, and every client deserves exceptional care in a welcoming and professional environment.
-                            </p>
+                            <p>Haniya Aesthetics is an aesthetic and skincare clinic located in Wapda Town, Lahore, offering a range of personalized beauty and skin treatments. We aim to help clients care for their skin and enhance their natural appearance through professional aesthetic services.
+
+                                Our treatment options include HydraFacial, carbon facial, PRP therapy, laser hair removal, Pico laser treatments, lip fillers, and anti-aging procedures. Each treatment is selected according to individual skincare goals and discussed with clients before proceeding.</p>
+                            <p>At Haniya Aesthetics, we believe every individual deserves attentive care and a comfortable treatment experience. Our focus is on providing a welcoming environment, personalized consultations, and clear information about available treatments.
+
+                                If you are looking for an aesthetic clinic in Lahore, visit Haniya Aesthetics near Wapda Town to explore our services and book an appointment.</p>
                             <button className="about-home-btn" onClick={() => navigate('/about')}>
                                 Learn More →
                             </button>
@@ -163,14 +163,12 @@ function Home() {
                     <div className="two-columns">
                         <div className="left-content animate-on-scroll">
                             <span className="section-tag" style={{ background: "transparent", color: "black" }}>
-                                Luxury Treatments
+                                Skin and Aesthetic Treatments in Lahore
                             </span>
                             <h2>
                                 Enhance Your Natural Beauty, With Expert Aesthetic Care
                             </h2>
-                            <p>
-                                Personalized aesthetic treatments designed to enhance your natural beauty with precision, care, and excellence.
-                            </p>
+                            <p>Explore a range of aesthetic and skincare treatments at Haniya Aesthetics in Wapda Town, Lahore. We offer personalized treatment options to help address different skincare and beauty concerns.</p>
                             <button className="view-all-btn" onClick={() => navigate('/services')}>
                                 View all services →
                             </button>
